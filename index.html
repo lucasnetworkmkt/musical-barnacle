@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth scroll-pt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>TecNova — Agência Digital | Sites de Alta Conversão</title>
+    <meta name="description" content="A TecNova cria sites modernos, rápidos e estratégicos para negócios que querem vender mais no digital. Tráfego Pago, SEO e Projetos 360." />
+    <meta property="og:title" content="TecNova — Agência Digital | Sites de Alta Conversão" />
+    <meta property="og:description" content="A TecNova cria sites modernos, rápidos e estratégicos para negócios que querem vender mais no digital." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tecnova.com.br" />
+    <link rel="icon" href="https://i.ibb.co/xtnsfcw6/Image-3.png" type="image/png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: '#050505', 
+                darker: '#000000',
+                accent: '#E60000', // Deep intense red
+                accentDark: '#990000',
+                green: '#2ECC71',
+                gray: '#A1A1AA',
+                text: '#FFFFFF', // Set text to white
+              }
+            },
+            fontFamily: {
+              sans: ['Roboto', 'sans-serif'],
+              heading: ['Outfit', 'sans-serif'],
+            },
+            boxShadow: {
+              'neon': '0 0 15px rgba(230, 0, 0, 0.4), 0 0 30px rgba(230, 0, 0, 0.2)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body.quiz-open .custom-cursor {
+        display: none !important;
+      }
+      .no-custom-cursor {
+         cursor: default !important;
+      }
+      a, button {
+         cursor: pointer;
+      }
+      ::selection {
+        background: #E60000;
+        color: white;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-dark text-brand-text antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
